@@ -99,6 +99,10 @@ DefectDojo is a comprehensive DevSecOps platform designed to help organizations 
 ## Using Filters and Sorting:
 * Use the filter panel on the left to apply desired filters.
 * Click on column headers to sort findings based on different attributes.
+* Tags can be filtered in many ways through both the UI and the API. 
+
+![Screenshot (1981)](https://github.com/user-attachments/assets/aae24584-2a35-4693-9fe9-2def77d54aef)
+
 
 ## Performing Actions:
 * Select a finding to view detailed information.
