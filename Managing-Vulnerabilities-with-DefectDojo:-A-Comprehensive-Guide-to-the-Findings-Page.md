@@ -3,7 +3,7 @@
 ## Overview
 DefectDojo is a comprehensive DevSecOps platform designed to help organizations manage and streamline their application security programs. The Findings page is a critical component of DefectDojo, where security professionals can manage, analyze, and act upon vulnerabilities discovered during security assessments. This documentation provides an overview of the key features and functionalities of the Findings page, enabling users to efficiently navigate and utilize this essential part of the platform.
 
-##   Examples of Findings:
+##   Example of Findings:
 * OpenSSL ‘ChangeCipherSpec’ MiTM Potential Vulnerability
 * Web Application Potentially Vulnerable to Clickjacking
 * Web Browser XSS Protection Not Enabled
@@ -85,6 +85,12 @@ DefectDojo is a comprehensive DevSecOps platform designed to help organizations 
 * Once a finding is selected, a new button appears with the name “Bulk Edit”. Clicking this button produces a dropdown menu with many options, but the focus is just on tags for now. Update the field to have the desired tag list as follows, and click submit
 
 ![Screenshot (1979)](https://github.com/user-attachments/assets/c83b086c-478b-452a-9c4c-200ae5d2b3ae)
+
+## How DefectDojo handles duplicates
+For example, let’s say that you had your Maximum Duplicates field set to ‘1’.
+First, you import Test 1.  Your report contains a vulnerability which is recorded as Finding A.
+Later, you import Test 2 contains the same vulnerability.  This will be recorded as Finding B, and Finding B will be marked as a duplicate of Finding A.
+Later still, you import Test 3 which also contains that vulnerability.  This will be recorded as Finding C, which will be marked as a duplicate of Finding A.  At this time, Finding B will be deleted from DefectDojo as the threshold for maximum duplicates has been crossed.
 
 
 
