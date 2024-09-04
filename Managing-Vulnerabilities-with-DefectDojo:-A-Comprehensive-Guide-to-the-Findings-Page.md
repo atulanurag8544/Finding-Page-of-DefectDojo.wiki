@@ -72,8 +72,8 @@ DefectDojo is a comprehensive DevSecOps platform designed to help organizations 
  * This field indicates the specific service or application affected by the vulnerability.
  * Provides detailed information about the impacted area, which is critical for targeted remediation efforts and risk assessment.
 
-## User Instructions
-# Navigating the Findings Page
+# User Instructions
+## Navigating the Findings Page
 ## Login Procedure:
 * Visit the DefectDojo demo server using the following URL: [DefectDojo dashboard](https://demo.defectdojo.org/dashboard).
 * Enter the username: admin.
