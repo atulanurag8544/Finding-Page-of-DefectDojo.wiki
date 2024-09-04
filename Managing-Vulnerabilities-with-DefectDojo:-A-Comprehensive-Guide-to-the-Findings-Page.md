@@ -3,6 +3,11 @@
 ## Overview
 DefectDojo is a comprehensive DevSecOps platform designed to help organizations manage and streamline their application security programs. The Findings page is a critical component of DefectDojo, where security professionals can manage, analyze, and act upon vulnerabilities discovered during security assessments. This documentation provides an overview of the key features and functionalities of the Findings page, enabling users to efficiently navigate and utilize this essential part of the platform.
 
+##   Examples of Findings:
+* OpenSSL ‘ChangeCipherSpec’ MiTM Potential Vulnerability
+* Web Application Potentially Vulnerable to Clickjacking
+* Web Browser XSS Protection Not Enabled
+
 ## Accessing the Findings Page
   *  URL: https://demo.defectdojo.org/finding
   *  Login Credentials:
@@ -107,5 +112,9 @@ DefectDojo is a comprehensive DevSecOps platform designed to help organizations 
 ## Performing Actions:
 * Select a finding to view detailed information.
 * Use the action buttons to triage, resolve, or integrate findings with other tools.
+
+## Create Findings
+Any vulnerabilities which were not contained in the previous import will be added to the Test automatically as new Findings.
+
 
 
