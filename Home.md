@@ -73,6 +73,28 @@ DefectDojo is a comprehensive DevSecOps platform designed to help organizations 
         * This field indicates the specific service or application affected by the vulnerability.
         * Provides detailed information about the impacted area, which is critical for targeted remediation efforts and risk assessment.
 
+User Instructions
+Navigating the Findings Page
+Login Procedure:
 
+Visit the DefectDojo demo server using the following URL: [Toggle navigation](https://app.writesonic.com/template/69d04a86-ce87-4771-9773-b1023c4de12b/chatsonic/ee75cf07-e9cb-479e-a118-847f21c82820?l_h=46ba9666-b746-450b-8525-ced3efa737a5#).
+Enter the username: admin.
+Enter the password: 1Defectdojo@demo#appsec.
+Click on Login to access the platform.
+Accessing the Findings Page:
+
+Once logged in, navigate to the main dashboard.
+Click on the "Findings" tab in the navigation menu to open the Findings Page.
+Using Filters and Sorting:
+
+Use the filter panel on the left to apply desired filters.
+Click on column headers to sort findings based on different attributes.
+Performing Actions:
+
+Select a finding to view detailed information.
+Use the action buttons to triage, resolve, or integrate findings with other tools.
+Visual Aids
+Screenshots: Place screenshots of the Findings Page interface, highlighting key sections such as the filter panel, finding details, and action buttons.
+Diagrams: Use flow diagrams to illustrate the process of triaging and resolving findings, as well as integration workflows with JIRA and Slack.
 
 
