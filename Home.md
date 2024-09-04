@@ -95,9 +95,9 @@ DefectDojo is a comprehensive DevSecOps platform designed to help organizations 
 
 # Visual Aids
  ## Screenshots: 
-* Place screenshots of the Findings Page interface, highlighting key sections such as the filter panel, finding details, and action buttons.
+ Place screenshots of the Findings Page interface, highlighting key sections such as the filter panel, finding details, and action buttons.
 
 ## Diagrams: 
-* Use flow diagrams to illustrate the process of triaging and resolving findings, as well as integration workflows with JIRA and Slack.
+Use flow diagrams to illustrate the process of triaging and resolving findings, as well as integration workflows with JIRA and Slack.
 
 
