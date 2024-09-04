@@ -76,6 +76,9 @@ DefectDojo is a comprehensive DevSecOps platform designed to help organizations 
 * When needing to update many findings with the same set of tags, the bulk edit menu can be used to ease the burden.
 * Once a finding is selected, a new button appears with the name “Bulk Edit”. Clicking this button produces a dropdown menu with many options, but the focus is just on tags for now. Update the field to have the desired tag list as follows, and click submit
 
+![Screenshot (1979)](https://github.com/user-attachments/assets/c83b086c-478b-452a-9c4c-200ae5d2b3ae)
+
+
 
 
 # User Instructions
