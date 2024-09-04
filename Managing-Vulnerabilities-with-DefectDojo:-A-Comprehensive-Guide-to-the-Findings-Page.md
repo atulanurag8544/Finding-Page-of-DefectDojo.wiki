@@ -18,7 +18,7 @@ DefectDojo is a comprehensive DevSecOps platform designed to help organizations 
 
 ###  2. Name
   * The Name column displays a brief description of the vulnerability, often reflecting the type of issue or the affected component.
- * Purpose: Provides a quick understanding of the nature of the vulnerability, aiding in the rapid assessment of the findings.
+ * Provides a quick understanding of the nature of the vulnerability, aiding in the rapid assessment of the findings.
 
 ### 3. CWE (Common Weakness Enumeration)
   * CWE is a standardized list of common software security weaknesses. Each vulnerability is assigned a CWE ID that categorizes the type of weakness.
