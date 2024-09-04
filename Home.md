@@ -12,9 +12,9 @@ DefectDojo is a comprehensive DevSecOps platform designed to help organizations 
 ## Key Features of the Findings Page
 
 ### 1. Severity
-      * The Severity column indicates the level of risk associated with each vulnerability, categorized into levels such as Low, Medium, High, and 
+  * The Severity column indicates the level of risk associated with each vulnerability, categorized into levels such as Low, Medium, High, and 
          Critical.   
-      * Helps prioritize vulnerabilities based on their potential impact on the application or system.
+  * Helps prioritize vulnerabilities based on their potential impact on the application or system.
 
 ###  2. Name
      * The Name column displays a brief description of the vulnerability, often reflecting the type of issue or the affected component.
