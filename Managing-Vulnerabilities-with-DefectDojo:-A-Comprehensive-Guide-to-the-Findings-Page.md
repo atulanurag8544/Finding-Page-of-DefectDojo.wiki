@@ -92,6 +92,7 @@ First, you import Test 1.  Your report contains a vulnerability which is recorde
 Later, you import Test 2 contains the same vulnerability.  This will be recorded as Finding B, and Finding B will be marked as a duplicate of Finding A.
 Later still, you import Test 3 which also contains that vulnerability.  This will be recorded as Finding C, which will be marked as a duplicate of Finding A.  At this time, Finding B will be deleted from DefectDojo as the threshold for maximum duplicates has been crossed.
 
+![Screenshot (1983)](https://github.com/user-attachments/assets/8f07673f-2ad3-4124-8959-be67e0ee6fdc)
 
 
 
