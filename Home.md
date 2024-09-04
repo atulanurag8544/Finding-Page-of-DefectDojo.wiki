@@ -56,21 +56,21 @@ DefectDojo is a comprehensive DevSecOps platform designed to help organizations 
    * Helps in tracking the source of the finding, which is useful for accountability and follow-up actions.
 
 ### 11. Found By
-    * The Found By column identifies the tool or method used to discover the vulnerability, such as manual testing, automated scans, or third-party 
+  * The Found By column identifies the tool or method used to discover the vulnerability, such as manual testing, automated scans, or third-party 
            integrations (e.g., Semgrep, Gitleaks).
-   *  Provides context on the origin of the finding, aiding in the analysis of the tool’s effectiveness and guiding remediation efforts.
+ *  Provides context on the origin of the finding, aiding in the analysis of the tool’s effectiveness and guiding remediation efforts.
 
 ### 12. Status
-    * The Status column reflects the current state of the vulnerability, such as Open, Active, Mitigated, or Verified.
-    * Helps in tracking the progress of each vulnerability's resolution, ensuring that issues are actively managed and closed in a timely manner.
+  * The Status column reflects the current state of the vulnerability, such as Open, Active, Mitigated, or Verified.
+  * Helps in tracking the progress of each vulnerability's resolution, ensuring that issues are actively managed and closed in a timely manner.
 ### 13. Group
-    * Grouping is used to organize vulnerabilities under specific categories, products, or teams within the organization.
-   * Enhances the management of vulnerabilities by allowing for the segmentation of findings based on relevant criteria, improving focus and 
+ * Grouping is used to organize vulnerabilities under specific categories, products, or teams within the organization.
+ * Enhances the management of vulnerabilities by allowing for the segmentation of findings based on relevant criteria, improving focus and 
           accountability.
 
 ### 14. Service
-   * This field indicates the specific service or application affected by the vulnerability.
-    * Provides detailed information about the impacted area, which is critical for targeted remediation efforts and risk assessment.
+ * This field indicates the specific service or application affected by the vulnerability.
+ * Provides detailed information about the impacted area, which is critical for targeted remediation efforts and risk assessment.
 
 ## User Instructions
 # Navigating the Findings Page
