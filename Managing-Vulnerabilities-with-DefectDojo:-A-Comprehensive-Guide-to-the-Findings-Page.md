@@ -72,6 +72,12 @@ DefectDojo is a comprehensive DevSecOps platform designed to help organizations 
  * This field indicates the specific service or application affected by the vulnerability.
  * Provides detailed information about the impacted area, which is critical for targeted remediation efforts and risk assessment.
 
+### 15.Bulk Edit Menu 
+* When needing to update many findings with the same set of tags, the bulk edit menu can be used to ease the burden.
+* Once a finding is selected, a new button appears with the name “Bulk Edit”. Clicking this button produces a dropdown menu with many options, but the focus is just on tags for now. Update the field to have the desired tag list as follows, and click submit
+
+
+
 # User Instructions
 ## Navigating the Findings Page
 ## Login Procedure:
