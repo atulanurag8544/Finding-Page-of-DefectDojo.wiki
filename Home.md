@@ -12,25 +12,25 @@ DefectDojo is a comprehensive DevSecOps platform designed to help organizations 
 ## Key Features of the Findings Page
 
 ### 1. Severity
-  > The Severity column indicates the level of risk associated with each vulnerability, categorized into levels such as Low, Medium, High, and Critical.   
-  > Helps prioritize vulnerabilities based on their potential impact on the application or system.
+   * The Severity column indicates the level of risk associated with each vulnerability, categorized into levels such as Low, Medium, High, and Critical.   
+   * Helps prioritize vulnerabilities based on their potential impact on the application or system.
 
 ###  2. Name
    > The Name column displays a brief description of the vulnerability, often reflecting the type of issue or the affected component.
    > Purpose: Provides a quick understanding of the nature of the vulnerability, aiding in the rapid assessment of the findings.
 
 ### 3. CWE (Common Weakness Enumeration)
-  > CWE is a standardized list of common software security weaknesses. Each vulnerability is assigned a CWE ID that categorizes the type of weakness.
-  > Allows for standardized tracking and referencing of vulnerabilities, facilitating better communication and documentation.
+     * CWE is a standardized list of common software security weaknesses. Each vulnerability is assigned a CWE ID that categorizes the type of weakness.
+     * Allows for standardized tracking and referencing of vulnerabilities, facilitating better communication and documentation.
 
 ### 4. Vulnerability ID
-  > A unique identifier assigned to each vulnerability within DefectDojo. This ID is used internally for tracking and managing vulnerabilities.
-  > Provides a unique reference for each finding, ensuring that vulnerabilities can be easily located and referenced across the system.
+ *  A unique identifier assigned to each vulnerability within DefectDojo. This ID is used internally for tracking and managing vulnerabilities.
+*   Provides a unique reference for each finding, ensuring that vulnerabilities can be easily located and referenced across the system.
 
 ### 5. EPSS Score (Exploit Prediction Scoring System)
-  > The EPSS Score represents the likelihood that a vulnerability will be exploited in the wild. It is derived from the EPSS model, which uses machine 
+  * The EPSS Score represents the likelihood that a vulnerability will be exploited in the wild. It is derived from the EPSS model, which uses machine 
     learning and historical data to estimate risk.
-  > Assists in determining the urgency of addressing a vulnerability based on its potential to be exploited.
+*   Assists in determining the urgency of addressing a vulnerability based on its potential to be exploited.
 
 ### 6. EPSS Percentile
    > The EPSS Percentile indicates the ranking of the vulnerability’s exploitability compared to other vulnerabilities. A higher percentile suggests a 
