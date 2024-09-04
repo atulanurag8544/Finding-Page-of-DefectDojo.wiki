@@ -75,7 +75,7 @@ DefectDojo is a comprehensive DevSecOps platform designed to help organizations 
 ## User Instructions
 # Navigating the Findings Page
 ## Login Procedure:
-* Visit the DefectDojo demo server using the following URL: [Toggle navigation](https://app.writesonic.com/template/69d04a86-ce87-4771-9773-b1023c4de12b/chatsonic/ee75cf07-e9cb-479e-a118-847f21c82820?l_h=46ba9666-b746-450b-8525-ced3efa737a5#).
+* Visit the DefectDojo demo server using the following URL: [DefectDojo dashboard](https://demo.defectdojo.org/dashboard).
 * Enter the username: admin.
 * Enter the password: 1Defectdojo@demo#appsec.
 * Click on Login to access the platform.
