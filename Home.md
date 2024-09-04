@@ -90,8 +90,8 @@ DefectDojo is a comprehensive DevSecOps platform designed to help organizations 
 * Click on column headers to sort findings based on different attributes.
 
 ## Performing Actions:
-Select a finding to view detailed information.
-Use the action buttons to triage, resolve, or integrate findings with other tools.
+* Select a finding to view detailed information.
+* Use the action buttons to triage, resolve, or integrate findings with other tools.
 
 # Visual Aids
  ## Screenshots: 
