@@ -1,7 +1,7 @@
 # Finding Page of DefectDojo
 
 ## Concept
-DefectDojo is a comprehensive DevSecOps platform designed to help organizations manage and streamline their application security programs. The Findings page is a critical component of DefectDojo, where security professionals can manage, analyze, and act upon vulnerabilities discovered during security assessments. This documentation provides an overview of the key features and functionalities of the Findings page, enabling users to efficiently navigate and utilize this essential part of the platform.
+DefectDojo is a DevSecOps platform that has a big impact on how organizations handle their app security programs. The Findings page plays a key role in DefectDojo. It's where security experts can keep track of, look into, and take action on weak spots found during security checks. This guide gives you an overview of what the Findings page can do. 
 
 ##   Example of Findings:
 * OpenSSL ‘ChangeCipherSpec’ MiTM Potential Vulnerability
@@ -78,31 +78,24 @@ Later still, you import Test 3 which also contains that vulnerability.  This wil
 
 
 # User Instructions
-## Navigating the Findings Page
-## Login Procedure:
-* Visit the DefectDojo demo server using the following URL: [DefectDojo dashboard](https://demo.defectdojo.org/dashboard).
-* Enter the username: admin.
-* Enter the password: 1Defectdojo@demo#appsec.
-* Click on Login to access the platform.
-
-## Accessing the Findings Page:
-* Once logged in, navigate to the main dashboard.
-* Click on the "Findings" tab in the navigation menu to open the Findings Page.
-
-## Using Filters and Sorting:
-* Use the filter panel on the left to apply desired filters.
-* Click on column headers to sort findings based on different attributes.
-* Tags can be filtered in many ways through both the UI and the API. 
-
-![Screenshot (1981)](https://github.com/user-attachments/assets/aae24584-2a35-4693-9fe9-2def77d54aef)
-
-
-## Performing Actions:
-* Select a finding to view detailed information.
-* Use the action buttons to triage, resolve, or integrate findings with other tools.
-
-## Create Findings
-Any vulnerabilities which were not contained in the previous import will be added to the Test automatically as new Findings.
+## How to Use the Findings Page
+### How to Log In:
+* Go to the DefectDojo demo server: [DefectDojo dashboard](https://demo.defectdojo.org/dashboard).
+* Type in the username: admin.
+* Type in the password: 1Defectdojo@demo#appsec.
+* Hit Login to enter the platform.
+### To access the Findings Page:
+* After logging in, go to the main dashboard.
+* Click the "Findings" tab in the menu to open the Findings Page.
+### To use Filters and Sorting:
+* Use the filter panel on the left to apply filters you want.
+* Click on column headers to sort findings by different attributes.
+* You can filter tags in many ways through both the UI and the API.
+### Taking Action:
+* Pick a finding to see detailed information.
+* Use the action buttons to sort out, fix, or link findings with other tools.
+Add Findings
+Any security weak spots not included in the previous import will be added to the Test as new Findings.
 
 
 
