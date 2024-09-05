@@ -1,7 +1,8 @@
 # Finding Page of DefectDojo
 
 ## Concept
-DefectDojo is a DevSecOps platform that has a big impact on how organizations handle their app security programs. The Findings page plays a key role in DefectDojo. It's where security experts can keep track of, look into, and take action on weak spots found during security checks. This guide gives you an overview of what the Findings page can do. 
+DefectDojo is a DevSecOps platform that has a big impact on how organizations handle their app security programs. The Findings page plays a key role in DefectDojo. It's where security experts can keep track of, look into, and take action on weak spots found during security checks. This guide gives you an overview of what the Findings page can do.It plays a key role in handling and monitoring security weak spots in your apps. It gives you a full picture of all detected issues helping you evaluate, sort, and tackle vulnerabilities .
+
 
 ##   Example of Findings:
 * OpenSSL ‘ChangeCipherSpec’ MiTM Potential Vulnerability
